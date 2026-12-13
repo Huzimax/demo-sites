@@ -1,0 +1,8 @@
+# Only docs/ is ever published. Everything else stays on this computer.
+/*
+!/.gitignore
+!/docs/
+
+# Private: never publish
+clients/
+leads/
