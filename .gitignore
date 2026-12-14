@@ -6,3 +6,7 @@
 # Private: never publish
 clients/
 leads/
+_old/
+.tools/
+node_modules/
+dist/
